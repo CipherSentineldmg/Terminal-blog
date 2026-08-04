@@ -1,0 +1,276 @@
+/* --- VARIABLES ET THÈME CYBERPUNK / MATRIX --- */
+:root {
+  --bg-primary: #05080c; /* Noir profond cyber */
+  --bg-card: #0d1117; /* Fond de la carte d'article */
+  --text-main: #d2f5e3; /* Vert très clair ultra lisible */
+  --text-muted: #527a67; /* Vert/Gris secondaire */
+  --accent-green: #00ff66; /* Vert Matrix néon */
+  --accent-cyan: #00f0ff; /* Cyan hacker */
+  --border-color: #1a3326; /* Bordure vert sombre */
+  --code-bg: #090d12; /* Fond des blocs de code */
+  --glow-color: rgba(0, 255, 102, 0.15);
+}
+
+/* --- REZ-À-ZÉRO & BASE --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Fira Code", "Consolas", "Courier New", monospace;
+  background-color: var(--bg-primary);
+  /* Fond grille Cyberpunk + Lueur néon */
+  background-image:
+    radial-gradient(
+      circle at 50% 20%,
+      rgba(0, 255, 102, 0.08) 0%,
+      transparent 60%
+    ),
+    linear-gradient(to right, rgba(0, 255, 102, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 255, 102, 0.03) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    30px 30px,
+    30px 30px;
+  color: var(--text-main);
+  line-height: 1.7;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* --- EFFET SCANLINES (LIGNES D'ÉCRAN DE HACKER) --- */
+body::before {
+  content: " ";
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%);
+  background-size: 100% 4px;
+  z-index: 100;
+  pointer-events: none;
+}
+
+/* --- EN-TÊTE PRINCIPALE --- */
+header {
+  width: 100%;
+  max-width: 850px;
+  padding: 20px 0 30px 0;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 1.4rem;
+  color: var(--accent-green);
+  text-shadow: 0 0 10px var(--glow-color);
+}
+
+header a {
+  color: var(--accent-cyan);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+header a:hover {
+  text-shadow: 0 0 8px var(--accent-cyan);
+}
+
+/* --- CONTENEUR DE L'ARTICLE (CYBER-CARD) --- */
+.article-container {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 40px;
+  max-width: 850px;
+  width: 100%;
+  box-shadow:
+    0 0 25px rgba(0, 255, 102, 0.05),
+    inset 0 0 15px rgba(0, 0, 0, 0.8);
+  position: relative;
+}
+
+/* Coin stylisé "Matrice" */
+.article-container::after {
+  content: "";
+  position: absolute;
+  top: -1px;
+  right: -1px;
+  width: 20px;
+  height: 20px;
+  border-top: 2px solid var(--accent-green);
+  border-right: 2px solid var(--accent-green);
+}
+
+.article-header h1 {
+  font-size: 2rem;
+  color: #ffffff;
+  line-height: 1.3;
+  margin-bottom: 12px;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+}
+
+.meta {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* --- CITATION D'ACCROCHE STYLISÉE --- */
+.intro-quote {
+  border-left: 3px solid var(--accent-green);
+  background-color: rgba(0, 255, 102, 0.04);
+  padding: 16px 20px;
+  margin: 24px 0;
+  font-style: italic;
+  color: #e2f9ed;
+  box-shadow: -5px 0 15px rgba(0, 255, 102, 0.1);
+}
+
+/* --- SÉPARATEUR & TITRES --- */
+hr {
+  border: none;
+  border-top: 1px dashed var(--border-color);
+  margin: 40px 0;
+}
+
+h2 {
+  color: var(--accent-green);
+  font-size: 1.4rem;
+  margin-top: 30px;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+h2::before {
+  content: "> ";
+  color: var(--accent-cyan);
+}
+
+h3 {
+  color: var(--accent-cyan);
+  font-size: 1.15rem;
+  margin: 24px 0 12px 0;
+}
+
+h4 {
+  color: var(--accent-green);
+  margin: 16px 0 8px 0;
+}
+
+/* --- LISTES & PARAGRAPHES --- */
+p {
+  margin-bottom: 16px;
+}
+
+ul,
+ol {
+  margin-left: 24px;
+  margin-bottom: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* --- BLOCS DE CODE TERMINAL --- */
+code {
+  background-color: var(--code-bg);
+  color: var(--accent-green);
+  padding: 3px 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+pre {
+  background-color: var(--code-bg);
+  border: 1px solid var(--border-color);
+  padding: 20px;
+  border-radius: 4px;
+  overflow-x: auto;
+  margin: 20px 0;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+pre code {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  color: var(--accent-cyan);
+}
+
+/* --- PIED DE PAGE --- */
+footer {
+  margin-top: auto;
+  padding: 40px 0 20px 0;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-align: center;
+}
+/* --- AUSTERITÉ & CARTES PAGE D'ACCUEIL --- */
+.card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.log-card {
+  background-color: var(--code-bg);
+  border: 1px solid var(--border-color);
+  padding: 20px;
+  border-radius: 4px;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.log-card:hover {
+  border-color: var(--accent-green);
+  box-shadow: 0 0 10px rgba(0, 255, 102, 0.1);
+}
+
+.log-card h3 {
+  margin: 8px 0;
+}
+
+.log-card h3 a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.log-card h3 a:hover {
+  color: var(--accent-cyan);
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--accent-green);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+.status-tag {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 0.75rem;
+  color: var(--accent-cyan);
+  background-color: rgba(0, 240, 255, 0.1);
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 1px solid rgba(0, 240, 255, 0.3);
+}

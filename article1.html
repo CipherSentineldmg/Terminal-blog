@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Le Code Décodé : HTML, CSS et JavaScript</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Mon Journal d'Apprentissage TI</h1>
+      <p><a href="index.html">← Retour à l'accueil</a></p>
+    </header>
+
+    <main>
+      <article class="article-container">
+        <header class="article-header">
+          <h1>Le Code Décodé : Comment Comprendre la Matrice du Web</h1>
+          <p class="meta">Publié le 4 août 2026 • Temps de lecture : 5 min</p>
+        </header>
+
+        <blockquote class="intro-quote">
+          « Vous ne vous êtes jamais dit que vous pourriez être comme Neo,
+          capable de voir et de comprendre le code ? Sachez qu’une telle chose
+          est possible. Avec les bons outils et un minimum de cogitation, tout
+          devient limpide. »
+        </blockquote>
+
+        <p>
+          Bienvenue dans mon journal d'apprentissage ! Dans cet article, nous
+          allons déconstruire les trois piliers fondamentaux qui composent la
+          totalité des sites web de notre quotidien : le <strong>HTML</strong>,
+          le <strong>CSS</strong> et le <strong>JavaScript</strong>.
+        </p>
+
+        <hr />
+
+        <section>
+          <h2>1. Les fondations : Le HTML</h2>
+
+          <h3>Qu’est-ce que c’est ?</h3>
+          <p>
+            Littéralement, <strong>HTML</strong> signifie
+            <em>HyperText Markup Language</em> (Langage de balisage hypertexte).
+          </p>
+          <ul>
+            <li>
+              <strong>Hypertexte :</strong> signifie qu’il est possible de créer
+              des liens entre les textes : c’est ce qui fait qu’en cliquant sur
+              un mot, on peut naviguer vers une autre page.
+            </li>
+            <li>
+              <strong>Balisage :</strong> signifie qu'on ajoute des marques
+              autour du contenu pour indiquer ce qu’il représente.
+            </li>
+          </ul>
+
+          <p>
+            Le HTML est un langage qui a ses propres règles d’écriture. Il ne
+            prend aucune décision, ne fait aucun calcul et ne répète pas
+            d'actions de lui-même. À la place, il sert à décrire la structure de
+            l'information :
+          </p>
+          <ul>
+            <li>Ceci est un titre</li>
+            <li>Ceci est un paragraphe</li>
+            <li>Ceci est une image</li>
+            <li>Ceci est un bouton</li>
+          </ul>
+
+          <p>
+            En d’autres termes, son rôle est la
+            <strong>description pure de ce que contient une page web</strong>.
+          </p>
+
+          <h3>Où et quand est-il utilisé ?</h3>
+          <p>
+            Le langage HTML intervient chaque fois qu’une personne ouvre un site
+            internet. Votre navigateur (Chrome, Firefox, Safari, Edge) lit le
+            fichier <code>.html</code> qu’il reçoit et « construit » la page
+            affichée à l’écran. Sans ce fichier, sans ces règles de structure,
+            il n’y aurait presque rien à afficher : aucun texte, aucune image,
+            aucun formulaire.
+          </p>
+
+          <h3>Comment fonctionne le système de balises ?</h3>
+          <p>
+            Le HTML fonctionne avec des <strong>balises</strong>. Une balise
+            ressemble à ceci : <code>&lt;p&gt;</code> ou
+            <code>&lt;h1&gt;</code>. Elles servent à donner un rôle au texte.
+          </p>
+
+          <p>
+            Par exemple : <code>&lt;h1&gt;Bienvenue&lt;/h1&gt;</code><br />
+            Ici, <code>&lt;h1&gt;</code> indique le début d’un titre principal,
+            tandis que <code>&lt;/h1&gt;</code> en indique la fin. Tout ce qui
+            se trouve entre les deux sera considéré comme un titre. Le
+            navigateur ne voit donc pas seulement du texte brut : il comprend
+            que c'est le titre principal de la page.
+          </p>
+
+          <p>
+            <strong>L'analogie de la boîte :</strong> Imaginez une boîte en
+            carton. Si elle n’est pas identifiée, personne ne sait ce qu’elle
+            contient. Maintenant, inscrivez dessus : <em>Livres</em>,
+            <em>Vêtements</em>, ou <em>Cuisine</em>. Les objets dans la boîte
+            n’ont pas changé, mais leur rôle est clairement défini. Le HTML
+            fonctionne exactement de cette façon.
+          </p>
+
+          <h4>Les balises les plus courantes :</h4>
+          <ul>
+            <li>
+              <strong>Le Titre principal :</strong>
+              <code>&lt;h1&gt;Titre&lt;/h1&gt;</code>
+            </li>
+            <li>
+              <strong>Le Paragraphe :</strong>
+              <code>&lt;p&gt;Bonjour tout le monde&lt;/p&gt;</code>
+            </li>
+            <li>
+              <strong>L’Image :</strong> <code>&lt;img src="chat.jpg"&gt;</code>
+              <em
+                >(qui indique au navigateur où chercher l'image à afficher)</em
+              >
+            </li>
+            <li>
+              <strong>Le Lien :</strong>
+              <code
+                >&lt;a href="https://example.com"&gt;Cliquez ici&lt;/a&gt;</code
+              >
+              <em>(le texte sur lequel on clique pour changer de page)</em>
+            </li>
+          </ul>
+
+          <p>
+            Les balises fonctionnent généralement comme un livre : elles
+            s’ouvrent et se referment. Si vous écrivez :
+          </p>
+          <pre><code>&lt;p&gt;
+Bonjour.
+Comment vas-tu ?
+&lt;/p&gt;</code></pre>
+          <p>
+            Le navigateur comprendra que l'ensemble de ce texte forme un seul et
+            unique paragraphe.
+          </p>
+
+          <h3>La structure hiérarchique</h3>
+          <p>
+            En gros, une page HTML ressemble à un arbre. Le tronc représente la
+            page entière ; les grosses branches représentent les grandes
+            sections ; les petites branches sont les éléments ; et les feuilles
+            constituent le contenu texte ou image. C’est ce qu’on appelle une
+            <strong>structure hiérarchique</strong> (ou arborescence).
+          </p>
+        </section>
+
+        <hr />
+
+        <section>
+          <h2>2. Le Monet du code : Le CSS</h2>
+
+          <p>
+            Maintenant, si on parlait d’un tout autre aspect du développement ?
+            Parlons du Monet du code, du Léonard de Vinci de la programmation
+            qui donne toute sa personnalité au Web : le
+            <strong>CSS</strong> (<em>Cascading Style Sheets</em> ou Feuilles de
+            style en cascade).
+          </p>
+
+          <p>
+            Le CSS intervient pour indiquer comment les éléments structurés en
+            HTML doivent s’afficher. Sans CSS, le Web ne serait que du texte
+            noir sur fond blanc, collé à gauche, comme dans les années 90.
+          </p>
+
+          <p>
+            Imaginez une maison en béton brut : sans peinture, sans fenêtres
+            déco, sans finitions. Ça, c’est le HTML. Le CSS, c’est le décorateur
+            d’intérieur et le designer qui reprennent le tout pour le
+            transformer. Il ne crée rien de nouveau sur le fond, mais il donne
+            un style unique à ce qui existe déjà.
+          </p>
+
+          <h3>Où et quand intervient-il ?</h3>
+          <p>
+            Le CSS s’exécute uniquement dans le navigateur, juste après que le
+            HTML a été lu par l'ordinateur. Le style s'applique dès que l'on
+            souhaite modifier des couleurs, une police d’écriture, la taille
+            d’une image ou même adapter la page à un écran de téléphone mobile.
+          </p>
+
+          <h3>Comment ça fonctionne ?</h3>
+          <p>
+            Et si je vous disais que son fonctionnement n’est pas si compliqué
+            que ça ? C'est comme faire de la peinture : les pinceaux sont les
+            lignes de code, et la toile est le contenu HTML.
+          </p>
+
+          <p>
+            Le CSS fonctionne par <strong>ciblage</strong>. Si le développeur
+            désire des paragraphes bleus, il demande au CSS de trouver tous les
+            paragraphes de la page et de les « peindre » en bleu. Aussi simple
+            que cela !
+          </p>
+
+          <p>Voici à quoi ressemble une règle CSS :</p>
+          <pre><code>p {
+  color: blue;
+  font-size: 18px;
+}</code></pre>
+
+          <p><strong>Explication pas à pas :</strong></p>
+          <ul>
+            <li>
+              <code>p</code> <strong>(Le sélecteur) :</strong> On pointe du
+              doigt l’élément HTML que l’on veut habiller (ici, les
+              paragraphes).
+            </li>
+            <li>
+              <code>color: blue;</code>
+              <strong>(La propriété et la valeur) :</strong> On change la
+              couleur du texte pour le peindre en bleu.
+            </li>
+            <li>
+              <code>font-size: 18px;</code> <strong>(La taille) :</strong> On
+              fixe la taille du texte à 18 pixels.
+            </li>
+          </ul>
+
+          <h3>L'analogie pour tout retenir : Le Skin de jeu vidéo</h3>
+          <p>Imaginez un personnage de jeu vidéo (type Fortnite ou Roblox) :</p>
+          <ul>
+            <li>
+              <strong>Le HTML</strong>, c’est la structure du personnage : 2
+              bras, 2 jambes, un tronc, une tête.
+            </li>
+            <li>
+              <strong>Le CSS</strong>, c’est le reste ! La couleur des cheveux,
+              la cape, le chapeau, la tenue : ce sont ses
+              <strong>Skins</strong>. Le personnage sous-jacent est le même,
+              mais son apparence change du tout au tout.
+            </li>
+          </ul>
+
+          <h3>Les fonctionnalités modernes</h3>
+          <p>
+            Ce qui fait la force du CSS aujourd'hui, ce sont des outils
+            ultra-puissants comme <strong>Flexbox</strong> et
+            <strong>Grid</strong>. Ce sont des assistants magiques pour ranger
+            les éléments proprement sur une page, un peu comme organiser les
+            icônes sur l’écran d’accueil de son téléphone.
+          </p>
+
+          <p>
+            Il y a aussi le concept de <strong>Responsive Design</strong> : le
+            CSS détecte la taille de l'écran utilisé. Si vous êtes sur un petit
+            smartphone, le texte va rétrécir pour s’y adapter et les éléments
+            vont se superposer proprement au lieu de déborder.
+          </p>
+        </section>
+
+        <hr />
+
+        <section>
+          <h2>3. Le cerveau en action : Le JavaScript</h2>
+
+          <p>
+            Après avoir construit le squelette et habillé notre création avec
+            les plus beaux styles, il est temps de lui insuffler la vie !
+            Laissez-moi vous présenter le maître à penser, le véritable cerveau
+            derrière chaque action sur le Web : le
+            <strong>JavaScript</strong> (ou <strong>JS</strong> pour les
+            intimes).
+          </p>
+
+          <p>
+            Si le HTML est la structure et le CSS est l'apparence, le JavaScript
+            est le langage de programmation qui apporte le mouvement, la logique
+            et l'intelligence. Sans lui, une page web serait comme une statue de
+            cire : très jolie à regarder, mais totalement immobile et incapable
+            de vous répondre.
+          </p>
+
+          <h3>Où et quand intervient-il ?</h3>
+          <p>
+            Le JavaScript s’exécute principalement directement dans votre
+            navigateur. Il entre en scène dès qu’une page web a besoin
+            d’interagir avec vous en temps réel, sans que vous ayez à recharger
+            la page complète.
+          </p>
+
+          <p>Il est partout autour de vous au quotidien :</p>
+          <ul>
+            <li>
+              Quand vous cliquez sur le bouton « J'aime » et que le cœur devient
+              rouge instantanément.
+            </li>
+            <li>
+              Quand vous tapez une recherche et que des propositions
+              apparaissent sous vos yeux à toute vitesse.
+            </li>
+            <li>
+              Quand un menu glisse depuis le côté de l'écran ou qu'une fenêtre
+              surgit.
+            </li>
+            <li>
+              Et même pour faire tourner des jeux vidéo complets directement
+              dans votre navigateur !
+            </li>
+          </ul>
+
+          <h3>Comment ça fonctionne ?</h3>
+          <p>
+            Et si je vous disais que le JavaScript fonctionne comme un réseau de
+            réactions en chaîne ? Il repose sur une logique très simple :
+            <strong>Déclencheur → Action</strong>.
+          </p>
+
+          <p>
+            Le développeur indique au navigateur :
+            <em
+              >« Écoute bien ce que fait l'utilisateur. S'il clique à cet
+              endroit, fais apparaître ce message ! »</em
+            >
+          </p>
+
+          <p>Voici à quoi ressemble une ligne de code JavaScript :</p>
+          <pre><code>bouton.addEventListener("click", function() {
+  alert("Bravo ! Tu as déverrouillé le niveau suivant !");
+});</code></pre>
+
+          <p><strong>Explication pas à pas :</strong></p>
+          <ul>
+            <li>
+              <code>bouton</code> : On cible le bouton qu'on a construit en HTML
+              et stylisé en CSS.
+            </li>
+            <li>
+              <code>.addEventListener("click", ...)</code> : Le JavaScript se
+              met en mode « écouteur ». Il guette patiemment le moment exact où
+              l'utilisateur va cliquer.
+            </li>
+            <li>
+              <code>alert(...)</code> : Dès que le clic se produit, BOOM ! Une
+              fenêtre de message apparaît à l'écran pour féliciter
+              l'utilisateur.
+            </li>
+          </ul>
+
+          <h3>L'analogie ultime : La voiture ou le Robot</h3>
+          <p>
+            Pour bien visualiser le rôle de chacun des trois langages, reprenons
+            notre exemple favori :
+          </p>
+          <ul>
+            <li>
+              <strong>Le HTML</strong>, c'est le châssis et la carrosserie de la
+              voiture (la structure).
+            </li>
+            <li>
+              <strong>Le CSS</strong>, c'est la peinture métallisée, les jantes
+              en alliage et les sièges en cuir (le style).
+            </li>
+            <li>
+              <strong>Le JavaScript</strong>, c'est le moteur V8,
+              l'accélérateur, les freins et l'ordinateur de bord ! Sans JS, la
+              voiture a un look d'enfer, mais elle reste désespérément garée au
+              garage.
+            </li>
+          </ul>
+
+          <p>
+            Ou si vous préférez les robots : le HTML est son corps, le CSS est
+            son armure, et le JavaScript est son <strong>cerveau</strong> qui
+            lui permet de marcher, parler et réfléchir dès que vous appuyez sur
+            la manette.
+          </p>
+        </section>
+
+        <hr />
+
+        <section>
+          <h2>En résumé : Le triptyque magique du Web</h2>
+          <p>
+            Vous avez maintenant sous les yeux les trois fondations essentielles
+            :
+          </p>
+          <ol>
+            <li>
+              <strong>HTML</strong> pour <em>structurer</em> (le
+              squelette/châssis).
+            </li>
+            <li>
+              <strong>CSS</strong> pour <em>styliser</em> (le skin/décoration).
+            </li>
+            <li>
+              <strong>JavaScript</strong> pour <em>animer</em> (le
+              cerveau/moteur).
+            </li>
+          </ol>
+          <p>
+            En comprenant le rôle de ces trois piliers, vous venez de faire vos
+            premiers pas pour percer le code de la Matrice. À vous maintenant
+            d'assembler ces briques pour créer vos propres univers virtuels !
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <p>© 2026 - Mon Journal d'Apprentissage TI</p>
+    </footer>
+  </body>
+</html>
