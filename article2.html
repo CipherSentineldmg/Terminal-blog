@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AXIS : la bêta 0.1 est disponible</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Mon Journal d'Apprentissage TI</h1>
+      <p><a href="index.html">← Retour à l'accueil</a></p>
+    </header>
+
+    <main>
+      <article class="article-container">
+        <header class="article-header">
+          <h1>AXIS : Anima Engine — la bêta 0.1 est disponible</h1>
+          <p class="meta">Publié le 12 décembre 2026 • Temps de lecture : 5 min</p>
+        </header>
+
+        <blockquote class="intro-quote">
+          « Le moteur de ton évolution intérieure. »
+        </blockquote>
+
+        <p>
+          Depuis la fin de l'été, je travaille sur <strong>AXIS</strong>, une
+          application gratuite qui transforme le développement personnel en
+          jeu de rôle. Aujourd'hui, la <strong>bêta 0.1</strong> est
+          disponible pour Android.
+        </p>
+
+        <hr />
+
+        <section>
+          <h2>1. C'est quoi, AXIS ?</h2>
+          <p>
+            Un RPG psychologique conçu d'abord pour les personnes
+            neurodivergentes (TDAH en tête). Tu as un niveau, de l'XP, des
+            compétences, des quêtes quotidiennes et des « boss » qui
+            représentent tes blessures et tes obstacles. L'idée : rendre
+            visibles les petits gestes quotidiens, plutôt que de compter sur la
+            seule motivation.
+          </p>
+          <p>
+            AXIS n'est <strong>pas</strong> un outil médical et ne remplace ni
+            un diagnostic, ni une thérapie.
+          </p>
+        </section>
+
+        <section>
+          <h2>2. Comment il est construit</h2>
+          <ul>
+            <li>
+              HTML, CSS et JavaScript, dans un seul fichier, sans framework.
+            </li>
+            <li>Web Audio pour l'ambiance sonore.</li>
+            <li>
+              <strong>Capacitor</strong> pour l'empaqueter en application
+              Android (notifications locales, vibrations).
+            </li>
+            <li>
+              Une IA (Gemini) est optionnelle et ne reçoit jamais le contenu du
+              journal : uniquement des données de jeu.
+            </li>
+            <li>
+              Tes données restent sur ton appareil (stockage local).
+            </li>
+          </ul>
+          <p>
+            C'est la suite directe de l'article précédent : le triptyque
+            HTML / CSS / JavaScript suffit à construire une vraie application.
+          </p>
+        </section>
+
+        <section>
+          <h2>3. Une règle qui ne pardonne pas</h2>
+          <p>
+            Chaque jour d'absence coûte 5 XP. Après <strong>11 jours</strong>
+            sans ouvrir l'app, la progression est remise à zéro (ton journal,
+            tes valeurs et ton profil sont conservés). C'est volontaire :
+            s'inspirer d'<em>Atomic Habits</em>, c'est accepter que la
+            constance compte plus que l'intensité. Cette règle est l'une des
+            choses que la bêta doit tester — si elle est trop dure, dis-le-moi.
+          </p>
+        </section>
+
+        <section>
+          <h2>4. Essayer la bêta</h2>
+          <ul>
+            <li>Plateforme : Android uniquement (APK, hors Play Store).</li>
+            <li>Période de bêta : du 11 décembre 2026 au 10 janvier 2027.</li>
+            <li>
+              Téléchargement et instructions d'installation :
+              <a href="https://ciphersentineldmg.github.io/AXIS_beta/"
+                >ciphersentineldmg.github.io/AXIS_beta</a
+              >
+            </li>
+            <li>
+              Empreinte SHA-256 de l'APK, pour vérifier le fichier :
+              <code
+                >37566bdc85bcbfa3e2910bece633242116b9f3a790b8336e87ede37c6c2c83d1</code
+              >
+            </li>
+          </ul>
+          <p>
+            Android avertira que l'app vient d'une source inconnue : c'est
+            normal pour une bêta hors Play Store. Vérifie l'empreinte si tu as
+            un doute.
+          </p>
+        </section>
+
+        <section>
+          <h2>5. Ce que j'attends de toi</h2>
+          <p>
+            Ouvre l'app quelques jours, puis dis-moi ce qui t'a aidé, ce qui t'a
+            agacé, et si tu as arrêté — et pourquoi. Les retours se font par
+            les « Issues » du dépôt public AXIS_beta sur GitHub ou par courriel
+            à <code>charles.soc@proton.me</code>.
+          </p>
+          <p>
+            Le code source reste privé et tous les droits sont réservés. Le
+            journal de développement, lui, est public et suit chaque étape.
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <p>© 2026 - Mon Journal d'Apprentissage TI</p>
+    </footer>
+  </body>
+</html>
